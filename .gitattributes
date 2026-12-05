@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.md linguist-documentation
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+
+scripts/*.ps1 linguist-detectable=false
+scripts/*.sh linguist-detectable=false
