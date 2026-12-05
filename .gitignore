@@ -1,0 +1,50 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Node ---
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# --- Environment and secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+
+# --- Models and large binaries ---
+assets/models/
+models/
+*.onnx
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+*.7z
+
+# --- Upstream clones ---
+third_party/*
+!third_party/README.md
+
+# --- Logs and OS files ---
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editors ---
+.idea/
+.vscode/
+*.swp
