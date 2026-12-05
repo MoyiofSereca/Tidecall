@@ -101,8 +101,8 @@ tidecall/
 Nothing runs yet — M1 adds the first service. To set up the workspace:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/tidecall.git
-cd tidecall
+git clone https://github.com/MoyiofSereca/Tidecall.git
+cd Tidecall
 cp .env.example .env          # Windows PowerShell: Copy-Item .env.example .env
 ```
 
